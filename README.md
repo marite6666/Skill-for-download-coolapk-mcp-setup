@@ -1,6 +1,6 @@
-[coolapk-mcp-setup地址:](https://github.com/yufeng-liang/coolapk-mcp-pro)
+使用的项目:[coolapk-mcp-setup](https://github.com/yufeng-liang/coolapk-mcp-pro)
 
-## 一、安装酷安 MCP Skill
+## 一、安装修理跟维护coolapk-mcp-setup的Skill
 将coolapk-mcp-setup的安装、DSH 注册、验收和账号失效排查整理成一个本地 Skill，方便给DSH使用  
 名称：`coolapk-mcp-setup`
 
@@ -18,7 +18,9 @@
 | 一键健康检查脚本 | ✅ |
 | 专项缓存清理 | ✅ |
 
-## 二、以后怎么使用？
+## 二、怎么使用？
+
+agent导入skill 
 
 直接对 AI 说：
 
