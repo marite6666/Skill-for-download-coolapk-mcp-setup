@@ -19,8 +19,8 @@
 | 专项缓存清理 | ✅ |
 
 ## 二、怎么使用？
-
-agent导入skill 
+下载skill.md(skill) 和 doctor.py(问题诊断脚本)  
+agent导入skill.md
 
 直接对 AI 说：
 
