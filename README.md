@@ -19,8 +19,9 @@
 | 专项缓存清理 | ✅ |
 
 ## 二、怎么使用？
-下载skill.md(skill) 和 doctor.py(问题诊断脚本)  
-agent导入skill.md
+下载coolapk-mcp-setup.zip  
+
+agent导入coolapk-mcp-setup.zip
 
 直接对 AI 说：
 
